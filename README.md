@@ -2,7 +2,7 @@
 
 `Estudante de Engenharia Elétrica · Dev Web`
 
-Me chamo Reney Júnior e curso Engenharia Elétrica na Estácio. Trabalho no setor de tecnologia, cuidando de sistemas, redes e automação, e é ali que coloco em prática o que aprendo nas aulas de Algoritmos e Lógica de Programação e de Desenvolvimento Web. Meu principal projeto é o **GN Central**, um painel web de gestão que desenvolvi com Next.js, TypeScript e Supabase, usando o Claude Code (IA de programação) como parceiro no desenvolvimento.
+Me chamo Reney Júnior e sou acadêmico no curso de Engenharia Elétrica. Trabalho no setor de tecnologia, cuidando de sistemas, redes e automação, e é ali que coloco em prática o que aprendo nas aulas de Algoritmos e Lógica de Programação e de Desenvolvimento Web. Meu principal projeto é o **GN Central**, um painel web de gestão que desenvolvi com Next.js, TypeScript e Supabase, usando o Claude Code (IA de programação) como parceiro no desenvolvimento.
 
 <p>
 <img alt="Curso: Engenharia Elétrica" src="https://img.shields.io/badge/CURSO-ENGENHARIA%20EL%C3%89TRICA-8957e5?style=for-the-badge&labelColor=6e40c9&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMyAyIDMgMTRoN2wtMSA4IDEwLTEyaC03eiIvPjwvc3ZnPg%3D%3D">
