@@ -43,9 +43,11 @@ Me chamo Reney Júnior e sou acadêmico no curso de Engenharia Elétrica. Trabal
 
 ### 🤖 Estatísticas
 
-<p>
-<img width="49%" alt="Estatísticas do GitHub de Reney Júnior" src="https://github-readme-stats.vercel.app/api?username=ReneyJr01&show_icons=true&theme=tokyonight&locale=pt-br&card_width=495&count_private=true&custom_title=Estat%C3%ADsticas%20do%20GitHub%20de%20Reney%20J%C3%BAnior">
-<img width="49%" alt="Sequência de contribuições" src="https://streak-stats.demolab.com?user=ReneyJr01&theme=tokyonight&locale=pt_BR">
+<p align="center">
+<img width="60%" alt="Sequência de contribuições" src="https://streak-stats.demolab.com?user=ReneyJr01&theme=tokyonight&locale=pt_BR&hide_border=true">
+</p>
+<p align="center">
+<img width="100%" alt="Gráfico de atividade no GitHub nos últimos 31 dias" src="https://github-readme-activity-graph.vercel.app/graph?username=ReneyJr01&theme=tokyo-night&hide_border=true&area=true&radius=6&custom_title=Atividade%20no%20GitHub">
 </p>
 
 ### 🚀 Projeto em destaque
