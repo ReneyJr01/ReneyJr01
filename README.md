@@ -20,12 +20,7 @@ Me chamo Reney Júnior e sou acadêmico no curso de Engenharia Elétrica. Trabal
 <p>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="40" alt="HTML5" title="HTML5">&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="40" alt="CSS3" title="CSS3">&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" title="JavaScript">
-</p>
-
-**🚀 No GN Central:** do banco de dados à publicação
-
-<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" title="JavaScript">&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" title="TypeScript">&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="40" alt="React" title="React">&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" title="Next.js">&nbsp;
@@ -38,8 +33,6 @@ Me chamo Reney Júnior e sou acadêmico no curso de Engenharia Elétrica. Trabal
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white"><img src="https://cdn.simpleicons.org/github/black" height="40" alt="GitHub" title="GitHub"></picture>&nbsp;
 <img src="https://cdn.simpleicons.org/claude" height="40" alt="Claude Code" title="Claude Code">
 </p>
-
-**🛠️ No dia a dia de TI:** suporte técnico · redes e automação residencial · nuvem e backup · Google Workspace · Notion
 
 ### 🤖 Estatísticas
 
